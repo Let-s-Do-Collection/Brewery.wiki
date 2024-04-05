@@ -3,9 +3,9 @@
   - [Silo](blocks#silo)
   - [Big Barrel](blocks#big-barrel)
   - [Brewingstation](blocks#brewingstation)
-  - [Beer Mug](#beer-mug)
+  - [Beer Mug](blocks#beer-mug)
+  - [Rope](blocks#rope)
 ### Items
-  - [Rope](items#rope)
   - [Food](items#food)
   - [Beverages](items#beverages)
   - [Armor](items#armor)
