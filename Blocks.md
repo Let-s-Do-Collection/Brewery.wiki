@@ -1,3 +1,29 @@
+### Wild Crops
+<img src="https://imgur.com/e69EP6X.png" alt="hops" align="left" width="50" height="50" style="margin-right:20px;">
+
+After successfully adding Brewery to your mods, you will be able to discover various new plant species in newly generated chunks. Some of these will be more common, while others will be rarer to find. So keep your eyes open!
+
+<br>
+
+**Hops**
+Can mostly be found in taiga biomes and all sub-variants. It can also be found in Villages and / or Woodland Mansions
+
+<br>
+
+**Corn**
+Can be found in Villages. If you having trouble finding Kernels just throw some Beetroot Seeds on a Woodcutter and enjoy your freshly... cut Kernels.
+
+<br>
+
+**Barley**
+Same as Corn. If you having trouble finding Barley Seeds just throw some Wheat Seeds on a Woodcutter and enjoy your freshly cut Barley Seeds.
+
+<br>
+
+**Note:** Hops will also spawn in modded biomes as long as their using the respective biome tags.
+
+***
+
 ### Silo
 <img src="https://imgur.com/v9XZ6Og.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
