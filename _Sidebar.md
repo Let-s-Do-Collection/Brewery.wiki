@@ -7,7 +7,6 @@
   - [Rope](blocks#rope)
 ### Items
   - [Food](items#food)
-  - [Beverages](items#beverages)
   - [Armor](items#armor)
   - [Completionist-Banner](items#completionist-banner)
 ### Effects
