@@ -7,6 +7,10 @@ Want to slice your chicken? Throw it on a Stonecutter!
 
 Need Mashed Potatoes? Toss them on a Stonecutter as well!
 
+<div align="center">
+  <img src="https://imgur.com/lVTuzc3.png" alt="display" width="500"/>
+</div>
+
 ***
 
 ### Armor
