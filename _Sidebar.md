@@ -18,6 +18,3 @@
   - [Haley](effects#haley)
   - [Pint Charisma](effects#pint-charisma)
   - [Partystarter](effects#partystarter)
-
-### Troubleshooting
-  - [Misc](faq)
