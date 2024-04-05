@@ -1,9 +1,9 @@
 ### Blocks
   - [Wild Crops](Wild-Crops)
-  - [Silo](Silo)
-  - [Big Barrel](Big-Barrel)
-  - [Brewingstation](Brewingstation)
-  - [Beer Mug](Beer-Mug)
+  - [Silo](#silo)
+  - [Big Barrel](#big-barrel)
+  - [Brewingstation](#brewingstation)
+  - [Beer Mug](#beer-mug)
 ### Items
   - [Rope](Rope)
   - [Food](Food)
