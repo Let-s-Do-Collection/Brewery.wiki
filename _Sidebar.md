@@ -10,6 +10,14 @@
   - [Armor](items#armor)
   - [Completionist-Banner](items#completionist-banner)
 ### Effects
-  - [Effects](Effects)
+  - [Toxic Touch](effects#toxic-touch)
+  - [Renewing Touch](effects#renewing-touch)
+  - [Protective Touch](effects#protective-touch)
+  - [Healing Touch](effects#healing-touch)
+  - [Saturated](effects#saturated-touch)
+  - [Haley](effects#haley)
+  - [Pint Charisma](effects#pint-charisma)
+  - [Partystarter](effects#partystarter)
+
 ### Troubleshooting
   - [Misc](faq)
