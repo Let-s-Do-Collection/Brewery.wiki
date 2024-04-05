@@ -3,8 +3,6 @@
 
 After successfully adding Brewery to your mods, you will be able to discover various new plant species in newly generated chunks. Some of these will be more common, while others will be rarer to find. So keep your eyes open!
 
-<br>
-
 **Hops**
 Can mostly be found in taiga biomes and all sub-variants. It can also be found in Villages and / or Woodland Mansions
 
