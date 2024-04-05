@@ -23,3 +23,33 @@ The big barrel currently serves merely as a decorative element. It requires a sp
 
 ***
 
+### Brewingstation
+<img src="https://imgur.com/CXOKfsn.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+
+Required for brewing beer and whiskey. Unlike ordinary blocks, the brewing station is larger: It consists of 5 separate blocks and therefore requires a space of 2x2x2 for placement.
+
+**Usage**
+
+The brewing station has no GUI and only operates through direct interaction. It is composed of the following blocks:
+* Kettle
+* Oven
+* Timer
+* Whistle
+The Kettle is the centerpiece: That's where all ingredients are placed. The Oven serves as a fire source and needs coal. The other parts are responsible for the minigame.
+
+After the correct ingredients have been placed, the kettle is filled with water, and the oven is lit, the minigame begins. It lasts about 45 seconds and during this time various events can occur that require a direct action from you (or your teammates). The brewing process is represented audiovisually.
+
+Occurring events:
+
+* Kettle needs water: The Whistle whistles, the water level of the Kettle is low - refill the Kettle with water
+* Kettle overboils: The water level of the Kettle is high, bubbling bubbles rise - remove water with an empty Water Bucket
+* The Timer ticks: Red particles and a ticking sound are emitted - press the button on the Timer
+* The Oven has too little heat: Smoke particles rise, the flame of the Oven is low - add more coal
+
+
+There are different tiers for the brewing station: Wood, Copper, and Netherite. To brew whiskey, you need Copper or Netherite.
+
+**Note:** The faster and better you complete the mini-game, the better the beer quality. If you use a Wood or Copper Brewing Station, some very bad things can even happen!
+
+***
+
