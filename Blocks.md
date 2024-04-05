@@ -24,6 +24,7 @@ Same as Corn. If you having trouble finding Barley Seeds just throw some Wheat S
 
 ### Silo
 <img src="https://imgur.com/v9XZ6Og.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
+<img src="https://imgur.com/p9Saamv.png" alt="silo" align="right" width="275" height="225" style="margin-right:20;">
 
 The silo is needed to dry harvested wheat, barley, or corn. The silo is modular and can be expanded in both width and height. The larger the silo, the higher the capacity and the shorter the drying time.
 
@@ -64,6 +65,7 @@ The Kettle is the centerpiece: That's where all ingredients are placed. The Oven
 After the correct ingredients have been placed, the kettle is filled with water, and the oven is lit, the minigame begins. It lasts about 45 seconds and during this time various events can occur that require a direct action from you (or your teammates). The brewing process is represented audiovisually.
 
 Occurring events:
+<img src="https://imgur.com/HBrfztv.png" alt="silo" align="right" width="250" height="200" style="margin-right:20px;">
 
 * Kettle needs water: The Whistle whistles, the water level of the Kettle is low - refill the Kettle with water
 * Kettle overboils: The water level of the Kettle is high, bubbling bubbles rise - remove water with an empty Water Bucket
