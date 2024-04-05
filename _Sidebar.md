@@ -3,10 +3,10 @@
   - [Silo](Silo)
   - [Big Barrel](Big-Barrel)
   - [Brewingstation](Brewingstation)
-  - [Beer Mug](Cakes)
+  - [Beer Mug](Beer-Mug)
 ### Items
   - [Rope](Rope)
-  - [Food(Food)
+  - [Food](Food)
   - [Beverages](Beverages)
   - [Armor](Armor)
   - [Completionist-Banner](Completionist-Banner)
