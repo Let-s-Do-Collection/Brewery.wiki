@@ -79,3 +79,9 @@ There are different tiers for the brewing station: Wood, Copper, and Netherite. 
 
 ***
 
+### Beer Mug
+<img src="https://imgur.com/yWEa3OK.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
+
+Not only serves as a mug for beer but can also be repurposed as a flower pot. Nice!
+<br>
+
