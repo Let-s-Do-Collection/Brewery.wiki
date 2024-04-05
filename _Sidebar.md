@@ -1,5 +1,5 @@
 ### Blocks
-  - [Wild Crops](Wild-Crops)
+  - [Wild Crops](blocks#wild-crops)
   - [Silo](blocks#silo)
   - [Big Barrel](blocks#big-barrel)
   - [Brewingstation](blocks#brewingstation)
