@@ -21,6 +21,7 @@ Here you can find some answers to the most frequently asked questions and a plai
 | BaumeisterJo  | For Development and Contributing                               |
 | Cristelknight | For Development and Contributing                               |
 | EC.           | For Development and Contributing                               |
+| Ninidaj       | For supporting me and the whole Let's Do Series                |
 | Tefnya        | For contributing RU translation                                |
 | unRoman       | For not doing the UK translation yet ❤️                        |
 | sillymoon     | For contributing CN translation                                |
