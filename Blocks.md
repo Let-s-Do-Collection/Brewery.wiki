@@ -24,7 +24,6 @@ Same as Corn. If you having trouble finding Barley Seeds just throw some Wheat S
 
 ### Silo
 <img src="https://imgur.com/v9XZ6Og.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
-<img src="https://imgur.com/p9Saamv.png" alt="silo" align="right" width="275" height="225" style="margin-right:20;">
 
 The silo is needed to dry harvested wheat, barley, or corn. The silo is modular and can be expanded in both width and height. The larger the silo, the higher the capacity and the shorter the drying time.
 
