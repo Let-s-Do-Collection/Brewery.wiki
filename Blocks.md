@@ -4,21 +4,21 @@
 After successfully adding Brewery to your mods, you will be able to discover various new plant species in newly generated chunks. Some of these will be more common, while others will be rarer to find. So keep your eyes open!
 
 **Hops**
-Can mostly be found in taiga biomes and all sub-variants. It can also be found in Villages and / or Woodland Mansions
+Can mostly be found in taiga biomes and all sub-variants. It can also be found in Villages and / or Woodland Mansions.
 
 <br>
 
 **Corn**
-Can be found in Villages. If you having trouble finding Kernels just throw some Beetroot Seeds on a Woodcutter and enjoy your freshly... cut Kernels.
+Can be found in Villages. If you are having trouble finding Kernels, just throw some Beetroot Seeds on a Stonecutter and enjoy your freshly... cut Kernels.
 
 <br>
 
 **Barley**
-Same as Corn. If you having trouble finding Barley Seeds just throw some Wheat Seeds on a Woodcutter and enjoy your freshly cut Barley Seeds.
+Same as Corn. If you are having trouble finding Barley Seeds, just throw some Wheat Seeds on a Stonecutter and enjoy your freshly cut Barley Seeds.
 
 <br>
 
-**Note:** Hops will also spawn in modded biomes as long as their using the respective biome tags.
+**Note:** Hops will also spawn in modded biomes as long as they use the respective biome tags.
 
 ***
 
@@ -59,6 +59,7 @@ The brewing station has no GUI and only operates through direct interaction. It 
 * Oven
 * Timer
 * Whistle
+
 The Kettle is the centerpiece: That's where all ingredients are placed. The Oven serves as a fire source and needs coal. The other parts are responsible for the minigame.
 
 After the correct ingredients have been placed, the kettle is filled with water, and the oven is lit, the minigame begins. It lasts about 45 seconds and during this time various events can occur that require a direct action from you (or your teammates). The brewing process is represented audiovisually.
@@ -74,7 +75,7 @@ Occurring events:
 
 There are different tiers for the brewing station: Wood, Copper, and Netherite. To brew whiskey, you need Copper or Netherite.
 
-**Note:** The faster and better you complete the mini-game, the better the beer quality. If you use a Wood or Copper Brewing Station, some very bad things can even happen!
+**Note:** The faster you complete the mini-game, the better the beer quality will be. Be cautious when using Wood or Copper Brewing Station, as sometimes it can result in undesirable outcomes!
 
 ***
 
@@ -96,6 +97,6 @@ After successfully adding Brewery to your mods, you will be able to discover var
 
 Even though hops can grow without a rope, they can be further stabilized with the use of one. This additional stabilization allows the hops to grow taller than 2 blocks.
 
-The rope can be attached to both fence posts and tripwire hooks. Ropes can also be stretched diagonally. At a height of more than 3 blocks, vertical ropes are automatically created at valid positions—if these are not needed, they can be easily removed with shears.
+The rope can be attached to both fence posts and tripwire hooks. Ropes can also be stretched diagonally. At a height of more than 3 blocks, vertical ropes are automatically created at valid positions - if these are not needed, they can be easily removed with shears.
 
 
