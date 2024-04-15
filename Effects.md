@@ -94,3 +94,12 @@ You're totally drunk.
 Ready to start the Party? Emits Firework Particles when hitting entities - also deals a small amount of damage. 
 
 <br>
+
+***
+
+### Snow White
+<img src="https://imgur.com/AqwAL8S.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+Animals flock to your side, enchanted by your presence.
+
+<br>
