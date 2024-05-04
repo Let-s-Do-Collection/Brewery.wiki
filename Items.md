@@ -1,11 +1,8 @@
 ### Food
 <img src="https://imgur.com/gWHBtGI.png" alt="silo" align="left" width="50" height="50" style="margin-right:20px;">
 
-What would the Brewfest be without food? There is a variety of food inspired by the Bavarian Oktoberfest. Most of it can be easily made in the Smoker. For others, one must get a bit more creative.
-
-Want to slice your chicken? Throw it on a Stonecutter!
-
-Need Mashed Potatoes? Toss them on a Stonecutter as well!
+What would the Brewfest be without food? There is a variety of food inspired by the Bavarian Oktoberfest. 
+Most dishes can be crafted at the crafting stations of various Let's Do Mods, such as the Roaster, Stove, and Cooking Pot from Farm&Charm.
 
 <div align="center">
   <img src="https://imgur.com/lVTuzc3.png" alt="display" width="500"/>
