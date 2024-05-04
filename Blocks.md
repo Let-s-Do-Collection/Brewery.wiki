@@ -8,16 +8,6 @@ Can mostly be found in taiga biomes and all sub-variants. It can also be found i
 
 <br>
 
-**Corn**
-Can be found in Villages. If you are having trouble finding Kernels, just throw some Beetroot Seeds on a Stonecutter and enjoy your freshly... cut Kernels.
-
-<br>
-
-**Barley**
-Same as Corn. If you are having trouble finding Barley Seeds, just throw some Wheat Seeds on a Stonecutter and enjoy your freshly cut Barley Seeds.
-
-<br>
-
 **Note:** Hops will also spawn in modded biomes as long as they use the respective biome tags.
 
 ***
