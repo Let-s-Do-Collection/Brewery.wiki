@@ -97,3 +97,5 @@ Even though hops can grow without a rope, they can be further stabilized with th
 
 The rope can be attached to both fence posts and tripwire hooks. Ropes can also be stretched diagonally. At a height of more than 3 blocks, vertical ropes are automatically created at valid positions - if these are not needed, they can be easily removed with shears.
 
+**Note:* Ropes will also allow Tomato Crops to grow taller than 2 Blocks.
+
