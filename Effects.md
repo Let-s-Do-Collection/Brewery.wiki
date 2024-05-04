@@ -34,15 +34,6 @@ Applies **Absorbtion** to all hit entities.
 
 ***
 
-### Saturated
-<img src="https://imgur.com/Wd53AYa.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
-
-Prevents you from getting too hungry too quickly.
-
-<br>
-
-***
-
 ### Haley
 <img src="https://imgur.com/f0B8Pcd.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
 
@@ -71,7 +62,7 @@ You're drunk.
 ***
 
 ### Blackout
-<img src="https://imgur.com/WF0nBnb.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
+<img src="https://imgur.com/lCexz7e.png" alt="blackout" align="left" width="50" height="50" style="margin-right:20px;">
 
 You're totally drunk. 
 
@@ -101,5 +92,59 @@ Ready to start the Party? Emits Firework Particles when hitting entities - also 
 <img src="https://imgur.com/AqwAL8S.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
 
 Animals flock to your side, enchanted by your presence.
+
+<br>
+
+***
+
+### Combustion
+<img src="https://imgur.com/Pa3GMTv.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+Sets nearby enemies on fire for a few seconds.
+
+<br>
+
+***
+
+### Explosion
+<img src="https://imgur.com/g113xxr.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+Explosions! We need more explosions! Attacks have a small chance to launch a fireball at the target.
+
+<br>
+
+***
+
+### Repulsion
+<img src="https://imgur.com/YxSIj6V.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+Enemies are pushed away at short intervals.
+
+<br>
+
+***
+
+### Lightning
+<img src="https://imgur.com/7zL9rHR.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+Struck by lightning! Attacks have a small chance to strike the target with lightning.
+
+<br>
+
+***
+
+### Mining
+<img src="https://imgur.com/S8fyZCh.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+The deeper you are, the faster you can mine.
+
+<br>
+
+***
+
+### Pacify
+<img src="https://imgur.com/yLU6kJE.png" alt="white" align="left" width="50" height="50" style="margin-right:20px;">
+
+You can safely look an Enderman directly in the eyes. Reduces the duration enemies pursue you.
 
 <br>
