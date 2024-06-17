@@ -23,7 +23,7 @@ Notable differences introduced in the Compat version include:
 
 * **New Items, Blocks and Effects**: Various new items have been added, including Whiskey, a Wodka, more Beer and a special Beer with unforeseen consequences. Also more Effects for the new Beer Variants - most of them with a offensive use. 
 
-* **Reworked Recipes:** Most Food Items have a different way of processing now - use a Mincer, Oven or Cooking Pot to craft them. This also 
+* **Reworked Recipes:** Most Food Items have a different way of processing now - use a Mincer, Oven or Cooking Pot to craft them. 
 
 * **Tables:** Alright - that's just a small one. But tables don't have any table cloth in it anymore when crafted. In Order to get your table cloth back you can simply use a Patterned Carpet on it. 
 <br>
