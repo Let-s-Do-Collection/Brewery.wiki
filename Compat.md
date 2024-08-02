@@ -4,7 +4,7 @@ This section is designed to clarify the differences between the two Brewery vers
 
 <br>
 
-**Please Note:** If you wan't to continue Brewery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
+**Please Note:** If you want to continue Brewery without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
 
 <br>
 
@@ -21,11 +21,11 @@ Notable differences introduced in the Compat version include:
 
 * **Ropes**: Ropes can now also be used to stabilize Tomatoes from Candlelight. 
 
-* **New Items, Blocks and Effects**: Various new items have been added, including Whiskey, a Wodka, more Beer and a special Beer with unforeseen consequences. Also more Effects for the new Beer Variants - most of them with a offensive use. 
+* **New Items, Blocks and Effects**: Various new items have been added, including Whiskey, Vodka, more Beer and a special Beer with unforeseen consequences. Also more Effects for the new Beer Variants - most of them with an offensive use. 
 
 * **Reworked Recipes:** Most Food Items have a different way of processing now - use a Mincer, Oven or Cooking Pot to craft them. 
 
-* **Tables:** Alright - that's just a small one. But tables don't have any table cloth in it anymore when crafted. In Order to get your table cloth back you can simply use a Patterned Carpet on it. 
+* **Tables:** Alright - that's just a small one. But tables don't have any table cloth in it anymore when crafted. In order to get your table cloth back you can simply use a Patterned Carpet on it. 
 <br>
 
 These enhancements streamline the gameplay experience, reduce item duplication, and enrich the thematic consistency of the mod series, while also facilitating a more integrated and cohesive mod environment.
