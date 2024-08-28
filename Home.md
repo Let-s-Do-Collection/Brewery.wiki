@@ -11,7 +11,7 @@ Thank you for downloading and playing Brewery! ❤️
 
 Here you can find some answers to the most frequently asked questions and a plain guideline. Keep in mind, that Brewery is still fairly new and I'm working a lot and hard on them. I'm constantly doing bugfixes, implementing new features, and trying to make it more user-friendly. 
 
-This wiki refers to the following version of Brewery: **2.0.0**
+This wiki refers to the following version of Brewery: **2.0.2**
 
 ### Special Thanks to
 
