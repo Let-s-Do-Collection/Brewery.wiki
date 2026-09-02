@@ -24,12 +24,11 @@ As a reward for wearing the full set, you become immune to the effects of alcoho
 
 ### Completionist Banner
 <img src="https://imgur.com/fMUvzvK.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
-The Completionist Banner is awarded to all players who have crafted all Beverages from the Brewery Mod.
+The Completionist Banner is awarded to all players who have craft and place the netherite brewingstation from the Brewery Mod.
 
 <br>
 <br>
 
-**Note:** To receive the respective Advancements, you need all the items in your inventory at the same time.
 
 <br>
 <br>
